@@ -1,7 +1,7 @@
 # Recipe Finder 🍳
 
 **SODV2205 – React Native App Development · Final Term Project**
-**Team Spice Coders:** Tai Tran (Lead) · Asen · Anastasiia
+**Team Spice Coders:** Tai Tran (Lead) · Anastasiia
 
 Recipe Finder is a React Native (Expo) mobile app for searching, browsing and saving recipes. All data comes live from [TheMealDB API](https://www.themealdb.com/api.php) using Axios and `async/await` — no local data or database.
 
@@ -85,7 +85,7 @@ RecipeFinder/
 | Member | Responsibilities |
 | --- | --- |
 | **Tai Tran** (Lead) | Repo & Expo setup, Axios API service, `useApiData` custom hook, React Navigation, README, code review & merging |
-| **Asen** | Home/Search & Recipe List screens, FlatList, `SearchBar`, `CategoryChip`, `LoadingSpinner`, `ErrorMessage` |
+| **Tai Tran** | Home/Search & Recipe List screens, FlatList, `SearchBar`, `CategoryChip`, `LoadingSpinner`, `ErrorMessage` |
 | **Anastasiia** | Recipe Details & Favorites screens, `useReducer` favourites, `RecipeCard`, `Header`, `IngredientItem`, icons & theme, screenshots |
 
 **Workflow:** each member works on a `feature/<name>` branch and merges through a pull request.
