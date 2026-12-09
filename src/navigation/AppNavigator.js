@@ -6,6 +6,8 @@ import RecipeListScreen from '../screens/RecipeListScreen';
 import RecipeDetailsScreen from '../screens/RecipeDetailsScreen';
 import FavoritesScreen from '../screens/FavoritesScreen';
 import { colors } from '../utils/theme';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import Header from '../components/Header';
 
 const Tab = createBottomTabNavigator();
 const HomeStack = createNativeStackNavigator();
@@ -45,7 +47,17 @@ function FavoritesStackScreen() {
       <FavoritesStack.Screen
         name="Favorites"
         component={FavoritesScreen}
-        options={{ title: 'My Favorites' }}
+       options={{
+  title: 'My Favorites',
+  header: () => (
+    <SafeAreaView
+      edges={['top']}
+      style={{ backgroundColor: colors.background }}
+    >
+      <Header title="My Favorites" />
+    </SafeAreaView>
+  ),
+}}
       />
       <FavoritesStack.Screen
         name="RecipeDetails"
