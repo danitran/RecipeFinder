@@ -4,29 +4,46 @@ import { Image, Pressable, StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { colors, fontSize, radius, spacing } from '../utils/theme';
 
-/**
- * Props: meal, onPress, onToggleFavorite, isFavorite
- * The heart only shows when onToggleFavorite is passed.
- */
-export default function RecipeCard({ meal, onPress, onToggleFavorite, isFavorite = false }) {
+export default function RecipeCard({
+  meal,
+  onPress,
+  onToggleFavorite,
+  isFavorite = false,
+}) {
   const details = [meal.strCategory, meal.strArea].filter(Boolean).join(' · ');
 
   return (
-    <Pressable
-      onPress={onPress}
-      style={({ pressed }) => [styles.card, pressed && styles.pressed]}
-      accessibilityRole="button"
-      accessibilityLabel={meal.strMeal}
-    >
-      <Image source={{ uri: meal.strMealThumb }} style={styles.image} />
-      <View style={styles.info}>
-        <Text style={styles.name} numberOfLines={2}>
-          {meal.strMeal}
-        </Text>
-        {details ? <Text style={styles.details}>{details}</Text> : null}
-      </View>
+    <View style={styles.card}>
+      <Pressable
+        onPress={onPress}
+        style={({ pressed }) => [
+          styles.recipeBody,
+          pressed && styles.pressed,
+        ]}
+        accessibilityRole="button"
+        accessibilityLabel={`Open ${meal.strMeal}`}
+      >
+        <Image source={{ uri: meal.strMealThumb }} style={styles.image} />
+
+        <View style={styles.info}>
+          <Text style={styles.name} numberOfLines={2}>
+            {meal.strMeal}
+          </Text>
+          {details ? <Text style={styles.details}>{details}</Text> : null}
+        </View>
+      </Pressable>
+
       {onToggleFavorite && (
-        <Pressable onPress={onToggleFavorite} hitSlop={10} accessibilityLabel="Toggle favourite">
+        <Pressable
+          onPress={onToggleFavorite}
+          style={styles.favoriteButton}
+          accessibilityRole="button"
+          accessibilityLabel={
+            isFavorite
+              ? `Remove ${meal.strMeal} from favorites`
+              : `Add ${meal.strMeal} to favorites`
+          }
+        >
           <Ionicons
             name={isFavorite ? 'heart' : 'heart-outline'}
             size={24}
@@ -34,7 +51,7 @@ export default function RecipeCard({ meal, onPress, onToggleFavorite, isFavorite
           />
         </Pressable>
       )}
-    </Pressable>
+    </View>
   );
 }
 
@@ -49,6 +66,11 @@ const styles = StyleSheet.create({
     borderColor: colors.border,
     padding: spacing.sm,
     marginBottom: spacing.md,
+  },
+  recipeBody: {
+    flex: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
   },
   image: {
     width: 80,
@@ -69,6 +91,12 @@ const styles = StyleSheet.create({
     marginTop: spacing.xs,
     fontSize: fontSize.sm,
     color: colors.muted,
+  },
+  favoriteButton: {
+    width: 44,
+    height: 44,
+    justifyContent: 'center',
+    alignItems: 'center',
   },
   pressed: {
     opacity: 0.7,

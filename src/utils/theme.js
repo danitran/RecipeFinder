@@ -2,10 +2,10 @@
 // Owner: Anastasiia – feel free to change colours, sizes and add more tokens.
 
 export const colors = {
-  primary: '#E4572E',
-  primaryLight: '#FDEDE8',
+primary: '#C44B27',
+ primaryLight: '#FFF0E8',
   background: '#FFFFFF',
-  surface: '#F7F4F1',
+surface: '#F8F4EF',
   text: '#1F2933',
   muted: '#6B7280',
   border: '#E5E7EB',
