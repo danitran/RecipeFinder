@@ -5,7 +5,7 @@
 
 Recipe Finder is a React Native (Expo) mobile app for searching, browsing and saving recipes. All data comes live from [TheMealDB API](https://www.themealdb.com/api.php) using Axios and `async/await` — no local data or database.
 
-> **Status:** In development. Core, navigation and the search flow (Home/Search, Recipe List) are done; Recipe Details and Favorites are in progress.
+> **Status:** Complete. All four screens are working with the live TheMealDB API.
 
 ---
 
