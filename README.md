@@ -1,4 +1,4 @@
-# Recipe Finder 🍳
+# Recipe Finder 
 
 **SODV2205 – React Native App Development · Final Term Project**
 **Team Spice Coders:** Tai Tran (Lead) · Anastasiia
