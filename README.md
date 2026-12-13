@@ -108,4 +108,4 @@ Full proposal: [Proposal_RecipeFinder.pdf](RecipeFinder-Phase1/RecipeFinder/docs
 
 | Home / Search | Recipe List | Recipe Details | Favorites |
 | --- | --- | --- | --- |
-| ![Home](screenshots/01-home.png) | ![Recipe List](screenshots/02-recipe-list.png) | ![Recipe Details](screenshots/03-recipe-details.png) | ![Favorites](screenshots/04-favorites.png) |
+| ![Home](screenshots/screenshots/01-home.png) | ![Recipe List](screenshots/screenshots/02-recipe-list.png) | ![Recipe Details](screenshots/screenshots/03-recipe-details.png) | ![Favorites](screenshots/screenshots/04-favorites.png) |
